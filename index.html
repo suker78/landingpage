@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimalist Shop - Premium Products</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/Home-css/style.css">
+</head>
+<body>
+    <header id="main-header">
+        <div class="container">
+            <nav>
+                <div class="logo floating">Minimal<span>Shop</span></div>
+                <a href="#products" class="btn">View Products</a>
+            </nav>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Premium Products, Minimal Prices</h1>
+            <p>Discover our carefully curated collection of high-quality items designed to elevate your everyday life.</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+    
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Featured Products</h2>
+            </div>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=764&q=80" alt="Wireless Headphones">
+                    </div>
+                    <div class="product-info">
+                        <h3>Wireless Headphones</h3>
+                        <p>Crystal clear sound with noise cancellation technology for immersive audio experience.</p>
+                        <div class="price">$149.99</div>
+                        <a href="products.html" class="btn">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=799&q=80" alt="Smart Watch">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smart Watch Pro</h3>
+                        <p>Track your fitness, receive notifications, and stay connected on the go.</p>
+                        <div class="price">$199.99</div>
+                        <a href="products.html" class="btn">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Bluetooth Speaker">
+                    </div>
+                    <div class="product-info">
+                        <h3>Portable Speaker</h3>
+                        <p>360° surround sound with 20 hours of playtime. Perfect for any occasion.</p>
+                        <div class="price">$89.99</div>
+                        <a href="products.html" class="btn">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="cta-section">
+        <div class="container cta-content">
+            <h2>Ready to Upgrade Your Lifestyle?</h2>
+            <p>Join thousands of satisfied customers who trust our premium products for their daily needs.</p>
+            <a href="products.html" class="btn cta-btn">Explore All Products</a>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2025 create by 0x6d Studio</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Scroll animations
+    document.addEventListener('DOMContentLoaded', function() {
+        let lastScroll = 0;
+        const header = document.getElementById('main-header');
+
+        window.addEventListener('scroll', function() {
+            const currentScroll = window.pageYOffset;
+
+            if (currentScroll <= 0) {
+                header.classList.remove('hidden');
+                return;
+            }
+
+            if (currentScroll > lastScroll && !header.classList.contains('hidden')) {
+                header.classList.add('hidden');
+            } else if (currentScroll < lastScroll && header.classList.contains('hidden')) {
+                header.classList.remove('hidden');
+            }
+
+            lastScroll = currentScroll;
+        });
+
+        const animateOnScroll = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.product-card, .section-title h2, .cta-section h2, .cta-section p, .cta-btn').forEach(el => {
+            animateOnScroll.observe(el);
+        });
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buy high-quality noise-cancelling headphones with 40 hours of battery and active noise cancellation.">
+    <title>Noise-Cancelling Headphones - MinimalShop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="/static/Detail Product-css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Minimal<span>Shop</span></div>
+                <a href="/products.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Products
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="product-detail">
+            <!-- Product Gallery -->
+            <div class="product-gallery">
+                <div class="thumbnail-container">
+                
+                </div>
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Noise-Cancelling Headphones" class="main-image">
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-info">
+                <span class="product-category">Audio Devices</span>
+                <h1 class="product-title">Portable Bluetooth Speaker</h1>
+
+                <div>
+                    <span class="product-price">$89.99</span>
+                    <span class="product-badge">Sale</span>
+                </div>
+
+                <div class="rating">
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="far fa-star" style="color: var(--warning);"></i>
+                    <span style="color: #777; margin-left: 5px;">(215 reviews)</span>
+                </div>
+
+                <p class="product-description">
+                    Experience crystal-clear audio with our comfortable on-ear noise-cancelling headphones. These lightweight headphones feature adaptive noise cancellation that automatically adjusts to your environment. With 30 hours of playtime and quick charge (5 minutes = 2 hours of playback), they're perfect for travel and daily commutes. The soft ear cushions provide all-day comfort.
+                </p>
+
+                <h2>Specifications</h2>
+                <table class="specs-table">
+                    <tr><td class="spec-label">Brand</td><td>SoundWave</td></tr>
+                    <tr><td class="spec-label">Model</td><td>NC-200</td></tr>
+                    <tr><td class="spec-label">Driver Size</td><td>32mm</td></tr>
+                    <tr><td class="spec-label">Noise Cancellation</td><td>Adaptive ANC</td></tr>
+                    <tr><td class="spec-label">Battery Life</td><td>30h (ANC on)</td></tr>
+                    <tr><td class="spec-label">Quick Charge</td><td>5min = 2h playback</td></tr>
+                    <tr><td class="spec-label">Bluetooth</td><td>5.2</td></tr>
+                    <tr><td class="spec-label">Weight</td><td>210g</td></tr>
+                    <tr><td class="spec-label">Microphone</td><td>Built-in beamforming mic</td></tr>
+                    <tr><td class="spec-label">Warranty</td><td>1 year</td></tr>
+                </table>
+
+                <div class="product-actions">
+                    <button class="btn btn-primary">Add to Cart</button>
+                    <button class="btn btn-outline">Buy Now</button>
+                </div>
+
+                <div class="warranty-info">
+                    <i class="fas fa-shield-alt" style="color: var(--secondary); font-size: 1.2rem;"></i>
+                    <span>1-year manufacturer warranty included</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            const mainImage = document.querySelector('.main-image');
+
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', function() {
+                    thumbnails.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                    mainImage.src = this.src;
+                    mainImage.alt = this.alt;
+                });
+            });
+
+            document.querySelector('.btn-primary').addEventListener('click', function() {
+                alert('Item added to cart!');
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buy high-quality noise-cancelling headphones with 40 hours of battery and active noise cancellation.">
+    <title>Noise-Cancelling Headphones - MinimalShop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="/static/Detail Product-css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Minimal<span>Shop</span></div>
+                <a href="products.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Products
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="product-detail">
+            <!-- Product Gallery -->
+            <div class="product-gallery">
+                <div class="thumbnail-container">
+                
+                </div>
+                <img src="https://images.unsplash.com/photo-1592155931584-901ac15763e3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Noise-Cancelling Headphones" class="main-image">
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-info">
+                <span class="product-category">More Product</span>
+                <h1 class="product-title">Eye-friendly reading experience</h1>
+
+                <div>
+                    <span class="original-price">$179.99</span>
+                    <span class="price-amount">$149.99</span>
+                    <span class="product-badge">16.6% Off</span>
+                </div>
+
+                <div class="rating">
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star-half-alt" style="color: var(--warning);"></i>
+                    <span style="color: #777; margin-left: 5px;">(428 reviews)</span>
+                </div>
+
+                <p class="product-description">
+                    Enjoy an eye-friendly reading experience with our premium E-Reader featuring a 6.8" E Ink Carta display with 300ppi resolution. The adjustable warm light reduces blue light exposure for comfortable nighttime reading. With 32GB storage and weeks of battery life, carry your entire library wherever you go.
+                </p>
+
+                <h2>Specifications</h2>
+                <table class="specs-table">
+                    <tr><td class="spec-label">Brand</td><td>ReadWell</td></tr>
+                    <tr><td class="spec-label">Model</td><td>ER-2000</td></tr>
+                    <tr><td class="spec-label">Display</td><td>6.8" E Ink Carta (300ppi)</td></tr>
+                    <tr><td class="spec-label">Lighting</td><td>Adjustable warm light</td></tr>
+                    <tr><td class="spec-label">Storage</td><td>32GB (holds 10,000+ books)</td></tr>
+                    <tr><td class="spec-label">Battery Life</td><td>Weeks (based on 30min/day)</td></tr>
+                    <tr><td class="spec-label">Formats</td><td>EPUB, PDF, MOBI, TXT</td></tr>
+                    <tr><td class="spec-label">Waterproof</td><td>IPX8 (up to 2m for 60min)</td></tr>
+                    <tr><td class="spec-label">Weight</td><td>195g</td></tr>
+                    <tr><td class="spec-label">Warranty</td><td>1 year</td></tr>
+                </table>
+
+                <div class="product-actions">
+                    <button class="btn btn-primary">Add to Cart</button>
+                    <button class="btn btn-outline">Buy Now</button>
+                </div>
+
+                <div class="warranty-info">
+                    <i class="fas fa-shield-alt" style="color: var(--secondary); font-size: 1.2rem;"></i>
+                    <span>1-year manufacturer warranty included</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            const mainImage = document.querySelector('.main-image');
+
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', function() {
+                    thumbnails.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                    mainImage.src = this.src;
+                    mainImage.alt = this.alt;
+                });
+            });
+
+            document.querySelector('.btn-primary').addEventListener('click', function() {
+                alert('Item added to cart!');
+            });
+        });
+    </script>
+</body>
+</html>

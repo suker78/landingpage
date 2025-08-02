@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buy high-quality noise-cancelling headphones with 40 hours of battery and active noise cancellation.">
+    <title>Noise-Cancelling Headphones - MinimalShop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="/static/Detail Product-css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Minimal<span>Shop</span></div>
+                <a href="products.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Products
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="product-detail">
+            <!-- Product Gallery -->
+            <div class="product-gallery">
+                <div class="thumbnail-container">
+                
+                </div>
+                <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Noise-Cancelling Headphones" class="main-image">
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-info">
+                <span class="product-category">More Product</span>
+                <h1 class="product-title">Compact Digital Camera</h1>
+
+                <div>
+                    <span class="product-price">$179.99</span>
+                    <span class="product-badge">Bestseller</span>
+                </div>
+
+                <div class="rating">
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star-half-alt" style="color: var(--warning);"></i>
+                    <span style="color: #777; margin-left: 5px;">(542 reviews)</span>
+                </div>
+
+                <p class="product-description">
+                    Capture your adventures with this lightweight 20MP digital camera featuring 5x optical zoom and 4K video recording. The large 1-inch sensor delivers exceptional low-light performance, while the flip-up touchscreen makes vlogging and selfies easy. Includes built-in Wi-Fi for instant sharing and USB charging for convenience on the go.
+                </p>
+
+                <h2>Specifications</h2>
+                <table class="specs-table">
+                    <tr><td class="spec-label">Brand</td><td>FotoPro</td></tr>
+                    <tr><td class="spec-label">Model</td><td>TravelShot Z5</td></tr>
+                    <tr><td class="spec-label">Sensor</td><td>1-inch 20MP CMOS</td></tr>
+                    <tr><td class="spec-label">Zoom</td><td>5x optical (24-120mm equivalent)</td></tr>
+                    <tr><td class="spec-label">Video</td><td>4K UHD at 30fps</td></tr>
+                    <tr><td class="spec-label">Screen</td><td>3" flip-up touchscreen</td></tr>
+                    <tr><td class="spec-label">ISO Range</td><td>100-25600</td></tr>
+                    <tr><td class="spec-label">Connectivity</td><td>Wi-Fi, Bluetooth</td></tr>
+                    <tr><td class="spec-label">Weight</td><td>298g (with battery)</td></tr>
+                    <tr><td class="spec-label">Warranty</td><td>2 years</td></tr>
+                </table>
+
+                <div class="product-actions">
+                    <button class="btn btn-primary">Add to Cart</button>
+                    <button class="btn btn-outline">Buy Now</button>
+                </div>
+
+                <div class="warranty-info">
+                    <i class="fas fa-shield-alt" style="color: var(--secondary); font-size: 1.2rem;"></i>
+                    <span>2-year manufacturer warranty included</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            const mainImage = document.querySelector('.main-image');
+
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', function() {
+                    thumbnails.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                    mainImage.src = this.src;
+                    mainImage.alt = this.alt;
+                });
+            });
+
+            document.querySelector('.btn-primary').addEventListener('click', function() {
+                alert('Item added to cart!');
+            });
+        });
+    </script>
+</body>
+</html>

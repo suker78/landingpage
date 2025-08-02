@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buy high-quality noise-cancelling headphones with 40 hours of battery and active noise cancellation.">
+    <title>Noise-Cancelling Headphones - MinimalShop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="/static/Detail Product-css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Minimal<span>Shop</span></div>
+                <a href="products.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Products
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="product-detail">
+            <!-- Product Gallery -->
+            <div class="product-gallery">
+                <div class="thumbnail-container">
+                
+                </div>
+                <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Noise-Cancelling Headphones" class="main-image">
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-info">
+                <span class="product-category">tech Accessories</span>
+                <h1 class="product-title">Fast charging for multiple devices</h1>
+
+                <div>
+                    <span class="product-price">$49.99</span>
+                    <span class="product-badge">Sale</span>
+                </div>
+
+                <div class="rating">
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star-half-alt" style="color: var(--warning);"></i>
+                    <span style="color: #777; margin-left: 5px;">(390 reviews)</span>
+                </div>
+
+                <p class="product-description">
+                    Charge up to 4 devices simultaneously with our powerful 60W GaN charging station. Featuring advanced Gallium Nitride technology for cooler, more efficient charging. Includes 2 USB-C ports (20W each) and 2 USB-A ports (10W each), perfect for smartphones, tablets, and other USB devices. Compact design with foldable plug for easy portability.
+                </p>
+
+                <h2>Specifications</h2>
+                <table class="specs-table">
+                    <tr><td class="spec-label">Brand</td><td>PowerFlow</td></tr>
+                    <tr><td class="spec-label">Model</td><td>CF-60</td></tr>
+                    <tr><td class="spec-label">Total Output</td><td>60W Max</td></tr>
+                    <tr><td class="spec-label">Ports</td><td>2× USB-C (20W), 2× USB-A (10W)</td></tr>
+                    <tr><td class="spec-label">Technology</td><td>GaN (Gallium Nitride)</td></tr>
+                    <tr><td class="spec-label">Input</td><td>100-240V AC</td></tr>
+                    <tr><td class="spec-label">Dimensions</td><td>75mm × 75mm × 30mm</td></tr>
+                    <tr><td class="spec-label">Weight</td><td>150g</td></tr>
+                    <tr><td class="spec-label">Features</td><td>Over-current protection, Foldable plug</td></tr>
+                    <tr><td class="spec-label">Warranty</td><td>18 months</td></tr> 
+                </table>
+
+                <div class="product-actions">
+                    <button class="btn btn-primary">Add to Cart</button>
+                    <button class="btn btn-outline">Buy Now</button>
+                </div>
+
+                <div class="warranty-info">
+                    <i class="fas fa-shield-alt" style="color: var(--secondary); font-size: 1.2rem;"></i>
+                    <span>18-month manufacturer warranty included</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            const mainImage = document.querySelector('.main-image');
+
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', function() {
+                    thumbnails.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                    mainImage.src = this.src;
+                    mainImage.alt = this.alt;
+                });
+            });
+
+            document.querySelector('.btn-primary').addEventListener('click', function() {
+                alert('Item added to cart!');
+            });
+        });
+    </script>
+</body>
+</html>

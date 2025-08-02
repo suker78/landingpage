@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buy high-quality noise-cancelling headphones with 40 hours of battery and active noise cancellation.">
+    <title>Noise-Cancelling Headphones - MinimalShop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="/static/Detail Product-css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Minimal<span>Shop</span></div>
+                <a href="products.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Products
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="product-detail">
+            <!-- Product Gallery -->
+            <div class="product-gallery">
+                <div class="thumbnail-container">
+                
+                </div>
+                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=764&q=80" alt="Noise-Cancelling Headphones" class="main-image">
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-info">
+                <span class="product-category">Audio Devices</span>
+                <h1 class="product-title">Noise-Cancelling Headphones</h1>
+
+                <div>
+                    <span class="product-price">$179.99</span>
+                    <span class="product-badge">Bestseller</span>
+                </div>
+
+                <div class="rating">
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star-half-alt" style="color: var(--warning);"></i>
+                    <span style="color: #777; margin-left: 5px;">(428 reviews)</span>
+                </div>
+
+                <p class="product-description">
+                    Immerse yourself in pure sound with our premium over-ear noise-cancelling headphones. Featuring advanced hybrid active noise cancellation technology, these headphones block out ambient noise. Enjoy 40 hours of battery life and fast charging.
+                </p>
+
+                <h2>Specifications</h2>
+                <table class="specs-table">
+                    <tr><td class="spec-label">Brand</td><td>AudioPro</td></tr>
+                    <tr><td class="spec-label">Model</td><td>NC-400</td></tr>
+                    <tr><td class="spec-label">Driver Size</td><td>40mm</td></tr>
+                    <tr><td class="spec-label">Noise Cancellation</td><td>Hybrid ANC</td></tr>
+                    <tr><td class="spec-label">Battery Life</td><td>40h (ANC on)</td></tr>
+                    <tr><td class="spec-label">Charging Time</td><td>2.5h (USB-C)</td></tr>
+                    <tr><td class="spec-label">Bluetooth</td><td>5.0 with aptX HD</td></tr>
+                    <tr><td class="spec-label">Weight</td><td>255g</td></tr>
+                    <tr><td class="spec-label">Microphone</td><td>Built-in with echo cancellation</td></tr>
+                    <tr><td class="spec-label">Warranty</td><td>2 years</td></tr>
+                </table>
+
+                <div class="product-actions">
+                    <button class="btn btn-primary">Add to Cart</button>
+                    <button class="btn btn-outline">Buy Now</button>
+                </div>
+
+                <div class="warranty-info">
+                    <i class="fas fa-shield-alt" style="color: var(--secondary); font-size: 1.2rem;"></i>
+                    <span>2-year manufacturer warranty included</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            const mainImage = document.querySelector('.main-image');
+
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', function() {
+                    thumbnails.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                    mainImage.src = this.src;
+                    mainImage.alt = this.alt;
+                });
+            });
+
+            document.querySelector('.btn-primary').addEventListener('click', function() {
+                alert('Item added to cart!');
+            });
+        });
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buy high-quality noise-cancelling headphones with 40 hours of battery and active noise cancellation.">
+    <title>Noise-Cancelling Headphones - MinimalShop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --light: #ecf0f1;
+            --dark: #1a252f;
+            --success: #2ecc71;
+            --warning: #f39c12;
+            --danger: #e74c3c;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        body::-webkit-scrollbar {
+            width: 10px;
+        }
+        body::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        body::-webkit-scrollbar-thumb {
+            background-color: var(--secondary);
+            border-radius: 10px;
+            border: 2px solid white;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .back-btn {
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .product-detail {
+            padding: 120px 0 50px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+        @media (min-width: 992px) {
+            .product-detail {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .product-gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        @media (min-width: 992px) {
+            .product-gallery {
+                flex-direction: row;
+            }
+        }
+
+        .thumbnail-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .thumbnail {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 5px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .thumbnail:hover, .thumbnail.active {
+            border-color: var(--secondary);
+        }
+
+        .main-image {
+            width: 100%;
+            height: 500px;
+            object-fit: contain;
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .product-info {
+            padding: 0 20px;
+        }
+
+        .product-title {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        .product-category {
+            display: inline-block;
+            background-color: var(--light);
+            color: var(--primary);
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 15px;
+        }
+
+        .product-price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--secondary);
+            margin: 20px 0;
+        }
+
+        .product-badge {
+            display: inline-block;
+            background-color: var(--danger);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-left: 15px;
+        }
+
+        .rating {
+            margin: 15px 0;
+        }
+
+        .product-description {
+            margin: 25px 0;
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        .specs-table tr:nth-child(even) {
+            background-color: #f5f5f5;
+        }
+
+        .specs-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .spec-label {
+            font-weight: 600;
+            color: var(--primary);
+            width: 40%;
+        }
+
+        .product-actions {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--secondary);
+            color: white;
+            flex: 2;
+        }
+
+        .btn-outline {
+            border: 2px solid var(--secondary);
+            color: var(--secondary);
+            background: white;
+            flex: 1;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--light);
+        }
+
+        .warranty-info {
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Minimal<span>Shop</span></div>
+                <a href="products.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Products
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="product-detail">
+            <!-- Product Gallery -->
+            <div class="product-gallery">
+                <div class="thumbnail-container">
+                
+                </div>
+                <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Noise-Cancelling Headphones" class="main-image">
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-info">
+                <span class="product-category">More Product</span>
+                <h1 class="product-title">Wireless Photo Printer</h1>
+
+                <div>
+                    <span class="product-price">$179.99</span>
+                    <span class="product-badge">Bestseller</span>
+                </div>
+
+                <div class="rating">
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star" style="color: var(--warning);"></i>
+                    <i class="fas fa-star-half-alt" style="color: var(--warning);"></i>
+                    <span style="color: #777; margin-left: 5px;">(428 reviews)</span>
+                </div>
+
+                <p class="product-description">
+                    Print your favorite memories instantly with our compact wireless photo printer. Connect seamlessly via Bluetooth or Wi-Fi to print high-quality photos directly from your smartphone. Features ZINK® zero-ink technology with vibrant, smudge-proof prints that last a lifetime.
+                </p>
+
+                <h2>Specifications</h2>
+                <table class="specs-table">
+                    <tr><td class="spec-label">Brand</td><td>PrintMagic</td></tr>
+                    <tr><td class="spec-label">Model</td><td>WP-200</td></tr>
+                    <tr><td class="spec-label">Print Technology</td><td>ZINK® Zero Ink</td></tr>
+                    <tr><td class="spec-label">Print Resolution</td><td>313 x 400 dpi</td></tr>
+                    <tr><td class="spec-label">Print Size</td><td>2" x 3"</td></tr>
+                    <tr><td class="spec-label">Connectivity</td><td>Bluetooth 4.2, Wi-Fi</td></tr>
+                    <tr><td class="spec-label">Battery Life</td><td>50 prints per charge</td></tr>
+                    <tr><td class="spec-label">Mobile App</td><td>iOS & Android compatible</td></tr>
+                    <tr><td class="spec-label">Weight</td><td>180g</td></tr>
+                    <tr><td class="spec-label">Warranty</td><td>1 year</td></tr>
+                </table>
+
+                <div class="product-actions">
+                    <button class="btn btn-primary">Add to Cart</button>
+                    <button class="btn btn-outline">Buy Now</button>
+                </div>
+
+                <div class="warranty-info">
+                    <i class="fas fa-shield-alt" style="color: var(--secondary); font-size: 1.2rem;"></i>
+                    <span>1-year manufacturer warranty included</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            const mainImage = document.querySelector('.main-image');
+
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', function() {
+                    thumbnails.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                    mainImage.src = this.src;
+                    mainImage.alt = this.alt;
+                });
+            });
+
+            document.querySelector('.btn-primary').addEventListener('click', function() {
+                alert('Item added to cart!');
+            });
+        });
+    </script>
+</body>
+</html>
